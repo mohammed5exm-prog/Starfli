@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول</title>
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="stylesheet" href="../fontawesome-free-7.0.0-web/css/all.css">
+</head>
+<body>
+    <header>
+        <div class="logo"> STAR FLIX </div>
+        <nav class="nav">
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="movies.html">الافلام</a></li>
+            <li><a href="series.html">المسلسلات</a></li>
+            <li><a href="login.html">تسجيل الدخول</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+    </nav>
+    </header>
+    
+    <section class="login-sec">
+        <form class="login-form">
+            <h2>تسجيل الدخول</h2>
+
+            <label for="email">البريد الالكتروني:</label>
+            <input type="email" name="email" placeholder="example@gmail.com" required>
+
+            <label for="password">كلمة المرور:</label>
+            <input type="password" name="password" minlength="8" placeholder="كلمة المرور" required>
+            
+            <button onclick="alert('تم تسجيل الدخول بنجاح')">دخول</button>
+
+            <p class="singup-link">ليس لديك حساب؟<a href="#">انشاء حساب</a></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة 2025</p>
+        <div class="social-icons">
+            <a href=""><i class="fa-solid fa-envelope"></i></a>
+            <a href=""><i class="fa-solid fa-phone"></i></a>
+        </div>
+    </footer>
+</body>
+</html>
